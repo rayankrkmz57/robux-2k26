@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>ROBUX 2K26</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial;
+    background:#111;
+    color:white;
+    text-align:center;
+}
+
+header{
+    background:#00b06f;
+    padding:20px;
+    font-size:35px;
+    font-weight:bold;
+}
+
+.container{
+    margin-top:100px;
+}
+
+input{
+    padding:12px;
+    margin:10px;
+    width:250px;
+    border:none;
+    border-radius:6px;
+}
+
+button{
+    padding:12px 20px;
+    margin-top:10px;
+    background:#00b06f;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#00995f;
+}
+
+.choice button{
+    width:200px;
+    margin:10px;
+    font-size:18px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+ROBUX 2K26
+</header>
+
+<div class="container" id="login">
+
+<h2>Connexion</h2>
+
+<input type="text" id="pseudo1" placeholder="Pseudo">
+<br>
+
+<input type="text" id="mot de passe" placeholder="mot de passe">
+<br>
+
+<button onclick="continuer()">Continuer</button>
+
+</div>
+
+
+<div class="container" id="robux" style="display:none;">
+
+<h2>Choisis tes Robux</h2>
+
+<div class="choice">
+<button onclick="robux(1000)">1 : 1000 Robux</button>
+<br>
+<button onclick="robux(2000)">2 : 2000 Robux</button>
+<br>
+<button onclick="robux(3000)">3 : 3000 Robux</button>
+</div>
+
+</div>
+
+<script>
+
+function continuer(){
+
+let p1 = document.getElementById("pseudo1").value;
+let p2 = document.getElementById("pseudo2").value;
+
+if(p1=="" || p2==""){
+alert("Remplis le pseudo et mot de passe !");
+return;
+}
+
+document.getElementById("login").style.display="none";
+document.getElementById("robux").style.display="block";
+
+}
+
+function robux(amount){
+alert("Tu as choisi " + amount + " Robux (démo)");
+}
+
+</script>
+
+</body>
+</html>
